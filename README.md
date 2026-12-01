@@ -1,4 +1,4 @@
-# 💬 Small Chat App
+# 💬 Lets Chat App
 
 🚀 **A Simple Real-Time Chat Application Built with JavaScript, CSS & EJS**
 
